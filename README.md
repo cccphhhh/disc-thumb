@@ -72,6 +72,10 @@
 
 DiscThumb is a tiny Windows Shell thumbnail handler for [DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) files. Run `一键显示缩略图.bat` (Install) to compile `DiscThumb.cs` with the built-in .NET Framework 4.x compiler and register per-user thumbnail providers for `.discproj`, `.iso` and `.iso.json`; run `一键卸载缩略图自动显示.bat` (Uninstall) to remove them. No admin rights required; requires 64-bit Windows 10/11.
 
+## 行为准则 / Code of Conduct
+
+本项目采用 [Contributor Covenant 2.1](CODE_OF_CONDUCT.md)（行为准则）。参与讨论、提 Issue 或 PR 即表示同意遵守。This project follows the [Contributor Covenant 2.1](CODE_OF_CONDUCT.md).
+
 ## License
 
 [MIT](LICENSE)
