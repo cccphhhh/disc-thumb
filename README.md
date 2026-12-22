@@ -4,9 +4,17 @@
 [![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.x-512BD4?logo=dotnet)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+> **本项目基于 [DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) 项目运行**：DiscThumb 是 DiscImageStudio 的配套小工具，不生成也不刻录光盘，只读取 DiscImageStudio 写出的工程与导出文件（`.discproj` 的 `thumbnailPngBase64`、`*.iso.json` 的 `format` 等字段），为它们在 Windows 资源管理器中显示缩略图。请先安装 DiscImageStudio 并用它保存工程 / 导出 ISO，再使用本工具。
+
 给 [DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) 的输出文件加一个 Windows 资源管理器缩略图处理器（Shell Thumbnail Handler）：在「大图标 / 超大图标」视图里，`.discproj`、`.iso`、`.iso.json` 直接显示盘面图、彩色 / 黑白角标或元数据卡片。
 
 ![效果预览](缩略图预览/sheet_preview.png)
+
+## 与 DiscImageStudio 的关系
+
+- DiscThumb 是 DiscImageStudio 的**外围配套工具**，基于其工程 / 导出文件格式运行，不修改主程序，也不参与图片生成、ISO 导出或刻录。
+- 相关文件均由 DiscImageStudio 产出：保存工程得到 `.discproj`（内含 256×256 盘面缩略图 `thumbnailPngBase64`），导出 ISO 得到 `.iso` 及同名 `.iso.json` 元数据；本工具只读取这些已有文件。
+- 已在 DiscImageStudio v1.8.0 的输出上实测通过（Windows 11 x64）；主程序升级若改动文件格式字段，可在 Issues 反馈。
 
 ## 显示效果
 
